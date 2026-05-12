@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+data/faiss_index/
+data/sample_docs/
+*.pdf
+*.docx
+.DS_Store
+venv/
+.venv/
